@@ -5,6 +5,7 @@ import Hero from "./sections/Hero.jsx";
 import About from "./sections/About.jsx";
 import Skills from "./sections/Skills.jsx";
 import Projects from "./sections/Projects.jsx";
+import Experience from "./sections/Experience.jsx";
 
 function App() {
   return (
@@ -14,18 +15,10 @@ function App() {
       <About />
       <Skills />
        <Projects />
+        <Experience />
 
-      <section id="projects">
-        <h2>My Projects</h2>
-      </section>
-
-      <section id="experience">
-        <h2>Experience</h2>
-      </section>
-
-      <section id="contact">
-        <h2>Contact Me</h2>
-      </section>
+      
+     
     </>
   );
 }
