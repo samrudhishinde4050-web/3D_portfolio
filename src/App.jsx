@@ -3,6 +3,7 @@ import React from "react";
 import Navbar from "./components/Navbar.jsx";
 import Hero from "./sections/Hero.jsx";
 import About from "./sections/About.jsx";
+import Skills from "./sections/Skills.jsx";
 
 function App() {
   return (
@@ -10,10 +11,7 @@ function App() {
       <Navbar />
       <Hero />
       <About />
-
-      <section id="skills">
-        <h2>My Skills</h2>
-      </section>
+      <Skills />
 
       <section id="projects">
         <h2>My Projects</h2>
